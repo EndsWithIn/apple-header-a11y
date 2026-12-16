@@ -4,6 +4,7 @@ Date: 2026-12-08 · Target: <https://www.apple.com/>
 File: `globalheader.umd.js` — 166,301 B, 91 lines, minified, no source map
 Source: `https://www.apple.com/api-www/global-elements/global-header/v1/assets/globalheader.umd.js`
 Companion: `apple-header-keyboard-a11y-findings-2026-12-08.md` (findings, measurements, residuals)
+Summary: `apple-header-a11y-work-summary-2026-12-08.pdf` (two-page PDF of the work)
 
 **What this is.** Eight exact string substitutions on the shipped header bundle: seven for
 panel naming + dialog attributes (§1 — §1/§2/§4 of the audit) and one for the Escape
