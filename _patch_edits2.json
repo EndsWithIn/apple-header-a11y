@@ -1,0 +1,15 @@
+{
+  "base": "globalheader.a11y-fixed.js",
+  "out": "globalheader.a11y-fixed2.js",
+  "edits": [
+    {
+      "edit": "2e",
+      "file": "globalheader.a11y-fixed2.js",
+      "offset": 43767,
+      "line": 1,
+      "old": "r===h&&this._flyoutTimeouts.push(setTimeout(()=>{i.focus()},300))",
+      "new": "r===h&&i&&this._flyoutTimeouts.push(setTimeout(()=>{i.focus()},300))",
+      "why": "Escape with focus on #globalnav-menutrigger-button closes the drawer while _lastFlyoutTrigger is still null; r===h then holds, and the 300 ms callback throws TypeError on i.focus()."
+    }
+  ]
+}
