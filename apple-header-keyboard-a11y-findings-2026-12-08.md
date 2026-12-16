@@ -3,6 +3,7 @@
 Date: 2026-12-08 · Target: <https://www.apple.com/> (home page, US English)
 Bundle: `globalheader.umd.js` — 166,301 B, 91 lines, minified, no source map
 Patch: `globalheader-a11y-patch-all-2026-12-08.md` (8 substitutions: 1a–1c, 2a–2d, 2e)
+Summary: `apple-header-a11y-work-summary-2026-12-08.pdf` (two-page PDF of the work)
 
 This is the findings summary; the edits themselves live in the patch note. It was rewritten
 after the original per-part notes were merged and removed.
