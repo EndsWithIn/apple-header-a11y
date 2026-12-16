@@ -77,3 +77,6 @@ at 402 px and `resizeTo` is a no-op.
 Nothing was deployed; apple.com is untouched. The patch exists only as a substitution note —
 no rebuilt bundle could be written on this device (Python blocked by Lockdown Mode, JS engine
 has no `fs`).
+
+Published at <https://github.com/EndsWithIn/apple-header-a11y> (branch `main`): this doc,
+`README.md`, the patch note, `globalheader.umd.js`, both patched bundles and the parse probe.

@@ -225,3 +225,6 @@ collection is 166,301 B, and a full-text search of it finds each of the eight ol
 line each, no stray hit on another line. (The exact per-string counts of 1 and the offsets
 in the table come from the origin replay above; a search here reports lines, not counts,
 and the bundle is only 91 lines. Line numbers match the site column in §1.)
+
+Published at <https://github.com/EndsWithIn/apple-header-a11y> (branch `main`) alongside
+`README.md`, `apple-header-keyboard-a11y-findings-2026-12-08.md` and the baseline bundle.

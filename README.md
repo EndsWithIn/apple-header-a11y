@@ -18,3 +18,13 @@ carry the same date and the same bundle figures (166,301 B, 91 lines, fingerprin
 `cc901dc0`), so a size or fingerprint mismatch means the bundle changed upstream.
 
 Nothing was deployed; apple.com is untouched.
+
+## See also
+
+Public copy of this repository: <https://github.com/EndsWithIn/apple-header-a11y>
+(`main`, README.md first, plus the same docs, baseline and patched bundles).
+To check out or pull it elsewhere:
+
+```sh
+git clone git@github.com:EndsWithIn/apple-header-a11y.git
+```
