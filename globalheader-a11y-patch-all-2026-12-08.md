@@ -227,4 +227,5 @@ in the table come from the origin replay above; a search here reports lines, not
 and the bundle is only 91 lines. Line numbers match the site column in §1.)
 
 Published at <https://github.com/EndsWithIn/apple-header-a11y> (branch `main`) alongside
-`README.md`, `apple-header-keyboard-a11y-findings-2026-12-08.md` and the baseline bundle.
+`README.md`, `apple-header-keyboard-a11y-findings-2026-12-08.md`, the baseline bundle and
+`apple-header-a11y-work-summary-2026-12-08.pdf` (a two-page PDF summary of the work).
